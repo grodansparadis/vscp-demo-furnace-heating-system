@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Docs: link to the documentation at the top of the README
 - Removed mongoose dependency from VSCP Works (bbcff65)
 - Some I/O redefined (5b35bc3)
 - Renamed sensors (0cce123)
